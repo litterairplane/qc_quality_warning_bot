@@ -1,0 +1,10 @@
+{
+  "name": "qc-quality-warning-sender",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@wecom/aibot-node-sdk": "1.0.7",
+    "dotenv": "17.2.3"
+  }
+}
